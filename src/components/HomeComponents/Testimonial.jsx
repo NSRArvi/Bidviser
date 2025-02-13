@@ -84,8 +84,8 @@ export default function Testimonial() {
         >
           {data.map((d, i) => (
             <SwiperSlide key={i}>
-              <div className="relative p-4 sm:p-6 md:p-8 lg:p-10 bg-[#292A32] text-white rounded-xl shadow-xl border-2 border-[#4175FC]">
-                <FaQuoteLeft className="text-4xl sm:text-5xl lg:text-6xl text-[#4175FC] mb-2 sm:mb-4" />
+              <div className="relative p-4 sm:p-6 md:p-8 lg:p-10 bg-[#292A32] text-white rounded-xl shadow-xl border-2 border-[#6C5AF6]">
+                <FaQuoteLeft className="text-4xl sm:text-5xl lg:text-6xl text-[#6C5AF6] mb-2 sm:mb-4" />
                 <p className="text-base sm:text-lg lg:text-xl my-2 sm:my-4 text-white">
                   {d.desc}
                 </p>

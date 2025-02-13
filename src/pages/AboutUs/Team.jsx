@@ -26,30 +26,30 @@ export default function Team() {
       name: "Md Ashik",
       designation: "Software Engineer",
     },
-    {
-      image: shihab,
-      name: "Md Shihab",
-      designation: "Student Counsellor",
-    },
-    {
-      image: rashid,
-      name: "Humayan Rashid",
-      designation: "Digital Marketer",
-    },
+    // {
+    //   image: shihab,
+    //   name: "Md Shihab",
+    //   designation: "Student Counsellor",
+    // },
+    // {
+    //   image: rashid,
+    //   name: "Humayan Rashid",
+    //   designation: "Digital Marketer",
+    // },
     {
       image: murad,
       name: "Md Murad",
-      designation: "Software Engineer",
+      designation: "SQA Engineer",
     },
   ];
   return (
     <div className="min-h-screen bg-gray-300 py-10 md:py-20">
       <h1 className="text-xl md:text-3xl lg:text-5xl font-semibold text-center">
-        Meet my <span className="text-[#6C5AF6]">team</span>
+        Meet my <span className="text-[#250EB0]">team</span>
       </h1>
-      <section className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 py-10 mx-5 md:container md:mx-auto">
+      <section className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2.5 py-10 mx-5 md:container md:mx-auto">
         {teamData.map((t) => (
-          <div className="group flex flex-col items-center gap-1.5 cursor-wait">
+          <div className="group flex flex-col items-center cursor-wait">
             <div className="relative group">
               <img src={nsign_white} alt="" />
               <img
@@ -59,8 +59,10 @@ export default function Team() {
               />
               <img src={t.image} alt="" className="absolute left-0 bottom-0" />
             </div>
-            <p className="text-xl font-semibold text-[#6C5AF6]">{t.name}</p>
-            <p>{t.designation}</p>
+            <div className="bg-white rounded shadow w-full py-1.5">
+              <p className="text-xl font-semibold text-[#250EB0] text-center">{t.name}</p>
+              <p className="text-center">{t.designation}</p>
+            </div>
           </div>
         ))}
       </section>

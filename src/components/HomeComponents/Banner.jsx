@@ -15,7 +15,7 @@ export default function Banner() {
       <div className="md:w-1/2">
         <h1 className="text-[40px] lg:text-[60px] font-semibold">
           One Stop Web Services Agency in{" "}
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#2317A9] to-[#6C5AF6]">Bangladesh</span>
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#2317A9] to-[#250EB0]">Bangladesh</span>
         </h1>
         <p className="lg:text-[20px] my-5">
           Coding Pixels, Framing Brands, & Showcasing Values— Welcome To
@@ -24,7 +24,7 @@ export default function Banner() {
         </p>
         <Button
           onClick={handleOpenDialogue}
-          className="bg-gradient-to-tr hover:bg-gradient-to-tl from-[#2317A9] to-[#6C5AF6] duration-300 ease-linear"
+          className="bg-gradient-to-tr hover:bg-gradient-to-tl from-[#2317A9] to-[#250EB0] duration-300 ease-linear"
         >
           Book an appointment
         </Button>

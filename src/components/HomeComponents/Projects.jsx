@@ -2,7 +2,7 @@ import React from "react";
 import image1 from "../../assets/Projects/bumrungraddiscover.png";
 import image2 from "../../assets/Projects/dynamic-exim.png";
 import image3 from "../../assets/Projects/homegrowbd.png";
-import image4 from "../../assets/Projects/pathshalait.png";
+import image4 from "../../assets/Projects/talukdarhomes.png";
 import image5 from "../../assets/Projects/top100handyman-net.png";
 import { Link } from "react-router-dom";
 import { BsEye } from "react-icons/bs";
@@ -10,11 +10,11 @@ import { BsEye } from "react-icons/bs";
 export default function Projects() {
   const projectimages = [
     {
-      url: "https://bumrungraddiscover.com/",
+      url: "https://discoverinternationalmedicalservice.com/",
       image: image1,
     },
     {
-      url: "https://pathshalait.com/",
+      url: "https://talukderhomes.com.au/",
       image: image4,
     },
     {

@@ -2,12 +2,9 @@ import {
   Button,
   Dialog,
   DialogBody,
-  DialogFooter,
-  DialogHeader,
 } from "@material-tailwind/react";
 import React, { useState } from "react";
 import { BsFillArrowUpRightCircleFill } from "react-icons/bs";
-import { Link } from "react-router-dom";
 
 export default function Services() {
   const [modalData, setModalData] = useState({});
@@ -156,7 +153,7 @@ export default function Services() {
           Empowering digital success through tailored web solutions. Let's bring
           your vision to life with our expertise in web development.
         </p>
-        <div className="grid lg:grid-cols-2 gap-5 mt-10">
+        <div className="grid gap-5 mt-10">
           {services.map((s, i) => (
             <div key={i} className="py-5 md:py-10  group">
               <div className="flex flex-col gap-5 h-full justify-between">

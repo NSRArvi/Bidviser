@@ -60,7 +60,7 @@ export default function Header() {
                     <ul className="z-50 absolute min-w-[400px] top-6 hidden group-hover:block shadow-xl rounded-xl bg-white p-5">
                       {mi.child.map((mic, i) => (
                         <li
-                          className="font-normal hover:bg-gradient-to-tr from-[#2317A9] to-[#6C5AF6] py-1.5 px-2.5 hover:text-white w-fit hover:ml-2.5 duration-300 ease-linear rounded"
+                          className="font-normal hover:bg-gradient-to-tr from-[#2317A9] to-[#250EB0] py-1.5 px-2.5 hover:text-white w-fit hover:ml-2.5 duration-300 ease-linear rounded"
                           key={i}
                         >
                           <Link to={mic.link}>{mic.name}</Link>
@@ -76,7 +76,7 @@ export default function Header() {
             </ul>
           </div>
           <div className="flex gap-5 items-center">
-            <Link to='/contact_us' className="hidden md:block px-4 py-2 font-semibold border-2 border-[#2317A9] hover:bg-gradient-to-tr from-[#2317A9] to-[#6C5AF6] hover:text-white rounded">
+            <Link to='/contact_us' className="hidden md:block px-4 py-2 font-semibold border-2 border-[#2317A9] hover:bg-gradient-to-tr from-[#2317A9] to-[#250EB0] hover:text-white rounded">
               Contact Us
             </Link>
             <button className="lg:hidden" onClick={() => setOpen(!open)}>
@@ -109,7 +109,7 @@ export default function Header() {
                         <ul className="flex flex-col items-end mr-5">
                           {mi.child.map((mic, i) => (
                             <li
-                              className="font-normal hover:bg-gradient-to-tr from-[#2317A9] to-[#6C5AF6] py-1.5 px-2.5 hover:text-white w-fit hover:mr-2.5 duration-300 ease-linear rounded"
+                              className="font-normal hover:bg-gradient-to-tr from-[#2317A9] to-[#250EB0] py-1.5 px-2.5 hover:text-white w-fit hover:mr-2.5 duration-300 ease-linear rounded"
                               key={i}
                             >
                               <Link to={mic.link}>{mic.name}</Link>
@@ -126,7 +126,7 @@ export default function Header() {
               ))}
             </ul>
             <div className="flex justify-end mt-5 mr-4">
-              <Link to='/contact_us' className="md:hidden px-4 py-2 font-semibold border-2 border-[#2317A9] hover:bg-gradient-to-tr from-[#2317A9] to-[#6C5AF6] hover:text-white rounded">
+              <Link to='/contact_us' className="md:hidden px-4 py-2 font-semibold border-2 border-[#2317A9] hover:bg-gradient-to-tr from-[#2317A9] to-[#250EB0] hover:text-white rounded">
                 Contact Us
               </Link>
             </div>

@@ -55,7 +55,7 @@ export default function Dialogue({ handleOpenDialogue }) {
             <span>Cancel</span>
           </Button>
           <Button
-            className="bg-gradient-to-tr hover:bg-gradient-to-tl from-[#2317A9] to-[#6C5AF6] duration-300 ease-linear"
+            className="bg-gradient-to-tr hover:bg-gradient-to-tl from-[#2317A9] to-[#250EB0] duration-300 ease-linear"
             onClick={handleOpenDialogue}
             size="sm"
           >
